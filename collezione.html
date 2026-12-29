@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIBELYS | Collezione 2027</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Scopri la nuova collezione di abbigliamento e fragranze | LIBELYS">
+<meta name="theme-color" content="#14110F">
+<meta property="og:title" content="LIBELYS | Collezione 2027">
+<meta property="og:description" content="Scopri la nuova collezione di abbigliamento e fragranze | LIBELYS">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LIBELYS">
+<meta property="og:url" content="https://libelys.it/collezione">
+<meta property="og:locale" content="it_IT">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Collezione | Libelys",
+  "url": "https://libelys.it/collezione.html",
+  "about": {
+    "@id": "https://libelys.it/#negozio"
+  }
+}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="fetchCatalog.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Libelys</a>
+    <nav class="nav" aria-label="Principale">
+      <a href="#boutique">La boutique</a>
+      <a href="#dove-siamo">Dove siamo</a>
+    </nav>
+  </div>
+</header>
+<main id="contenuto">
+  <h2>Collezione</h2>
+
+  <section class="catalog-controls" aria-label="Filtri catalogo">
+    <input
+      type="search"
+      id="search"
+      placeholder="Cerca capi, tessuti, categorie..."
+      aria-label="Cerca prodotti"
+    >
+
+    <select id="size-filter" aria-label="Filtra per taglia">
+      <option value="">Tutte le taglie</option>
+      <option value="XS">XS</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <select id="sort" aria-label="Ordina per">
+      <option value="newest">Più recenti</option>
+      <option value="price-asc">Prezzo: crescente</option>
+      <option value="price-desc">Prezzo: decrescente</option>
+    </select>
+  </section>
+
+  <div id="catalog-grid" class="catalog-grid"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>© 2026 LIBELYS – Via Alessandria, 180A, 00198 Roma</p>
+  </div>
+</footer>
+</body>
+</html>

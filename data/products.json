@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Maglioncino test",
+    "price": 99.99,
+    "sizes": ["S", "M", "L"],
+    "category": "dresses",
+    "dateAdded": "2026-12-29",
+    "description": "Maglioncino test molto bello.",
+    "image": "data/img/collezione2027/maglioncino.webp",
+    "alt": "Descrizione del maglioncino test"
+  }
+]
