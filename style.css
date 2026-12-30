@@ -165,19 +165,66 @@ footer p { margin: 0; }
 .brand { font-size: 1.05rem; letter-spacing: .24em; }
 }
 
-/* CATALOG PAGE */
-
+/* ---------- Catalogo (catalog.html) ---------- */
 .catalog-controls {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.catalog-controls input,
+.catalog-controls select {
+  padding: 0.65rem 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid rgba(201, 163, 91, 0.55);
+  border-radius: 0;
+}
+
+.catalog-controls input {
+  flex: 1 1 240px;
+}
+
+.catalog-controls input::placeholder {
+  color: var(--text-on-cream);
+  opacity: 0.6;
 }
 
 .catalog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2.25rem 1.75rem;
+}
+
+.catalog-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3.5rem 1rem;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--text-on-cream);
+}
+
+/* ---------- Card prodotto (catalog.html) ---------- */
+.product-card {
+  background: transparent;
+  border-bottom: 1px solid rgba(201, 163, 91, 0.35);
+  transition: transform 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+}
+
+.product-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  height: 100%;
 }
 
 .product-card img {
@@ -185,8 +232,140 @@ footer p { margin: 0; }
   aspect-ratio: 4 / 5;
   object-fit: cover;
   display: block;
+  background: var(--beige);
+}
+
+.product-info {
+  padding: 1rem 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.product-info h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: var(--ink);
 }
 
 .product-price {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--espresso);
+}
+
+.product-description {
+  margin: 0.2rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-on-cream);
+}
+
+.product-sizes,
+.product-category {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--text-on-cream);
+  opacity: 0.8;
+}
+
+/* ---------- Scheda articolo (/articolo/*.html) ---------- */
+.product-page {
+  width: min(1120px, 100% - 2rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3.5rem, 8vw, 6rem);
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  color: var(--ink);
+}
+
+.back-link:hover {
+  border-bottom-color: var(--amber);
+}
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.product-detail-media img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+  background: var(--beige);
+}
+
+.product-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.product-detail-info h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+  line-height: 1.08;
+  color: var(--ink);
+}
+
+.product-detail-info .product-price {
+  font-size: 1.25rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(201, 163, 91, 0.35);
+}
+
+.product-detail-info .product-description {
+  font-size: 1.05rem;
+  max-width: 52ch;
+}
+
+/* Pulsante WhatsApp coordinato al pulsante .visit a.map */
+.whatsapp-btn {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 1rem;
+  padding: 0.9rem 1.8rem;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  background: transparent;
+  text-decoration: none;
+  font-family: var(--sans);
+  font-size: 0.9rem;
   font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+@media (min-width: 768px) {
+  .product-detail {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
+  }
 }

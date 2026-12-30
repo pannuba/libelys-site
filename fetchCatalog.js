@@ -60,7 +60,10 @@ function renderCards(products) {
 
     const card = document.createElement('article');
     card.className = 'product-card';
-    card.href = `articolo/${slug}.html`;
+
+    const link = document.createElement('a');
+    link.className = 'product-card-link';
+    link.href = `articolo/${slug}.html`;
 
     const img = document.createElement('img');
     img.src = p.image;
@@ -86,7 +89,8 @@ function renderCards(products) {
     sizes.textContent = `Taglie: ${p.sizes.join(', ')}`;
 
     body.append(title, price, desc, sizes);
-    card.append(img, body);
+    link.append(img, body);
+    card.append(link);
     grid.appendChild(card);
   }
 }
