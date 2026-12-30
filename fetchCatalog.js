@@ -6,6 +6,15 @@ async function init() {
   applyFilters();
 }
 
+function slugify(text) {
+  return String(text || '')
+    .normalize('NFKD')
+    .replace(/[^\x00-\x7F]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '') || 'articolo';
+}
+
 function applyFilters() {
   const query = document.getElementById('search').value.trim().toLowerCase();
   const size = document.getElementById('size-filter').value; // e.g. "" or "S"
@@ -47,8 +56,11 @@ function renderCards(products) {
   }
 
   for (const p of products) {
+    const slug = slugify(p.title);
+
     const card = document.createElement('article');
     card.className = 'product-card';
+    card.href = `articolo/${slug}.html`;
 
     const img = document.createElement('img');
     img.src = p.image;

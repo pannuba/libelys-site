@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} | LIBELYS</title>
+
+<meta name="robots" content="noindex">
+
+<meta name="description" content="{{META_DESCRIPTION}}">
+<meta name="theme-color" content="#14110F">
+<meta property="og:type" content="product">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="LIBELYS">
+<meta property="og:url" content="{{PAGE_URL}}">
+<meta property="og:title" content="{{TITLE}} | LIBELYS">
+<meta property="og:description" content="{{META_DESCRIPTION}}">
+<meta property="og:image" content="{{IMAGE_URL}}">
+
+<link rel="canonical" href="{{PAGE_URL}}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<script type="application/ld+json">
+  {{JSON_LD}}
+</script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Libelys</a>
+    <nav class="nav" aria-label="Principale">
+      <a href="#boutique">La boutique</a>
+      <a href="#dove-siamo">Dove siamo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenuto" class="wrap">
+  <a href="/collezione.html" class="back-link">&larr; Torna al catalogo</a>
+
+  <article class="product-detail">
+    <div class="product-detail-media">
+      <img src="{{IMAGE_SRC}}" alt="{{IMAGE_ALT}}">
+    </div>
+
+    <div class="product-detail-info">
+      <h1>{{TITLE}}</h1>
+      <p class="product-price">&euro;{{PRICE_DISPLAY}}</p>
+      <p class="product-description">{{DESCRIPTION}}</p>
+      <p class="product-sizes"><strong>Taglie disponibili:</strong> {{SIZES}}</p>
+      <p class="product-category"><strong>Categoria:</strong> {{CATEGORY}}</p>
+
+      <a
+        class="whatsapp-btn"
+        href="https://wa.me/39XXXXXXXXXX?text={{WHATSAPP_TEXT}}"
+        target="_blank"
+        rel="noopener"
+      >
+        Chiedi informazioni su WhatsApp
+      </a>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>© 2026 LIBELYS – Via Alessandria, 180A, 00198 Roma</p>
+  </div>
+</footer>
+</body>
+</html>
