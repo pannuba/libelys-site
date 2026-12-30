@@ -102,7 +102,7 @@ background: var(--gold); color: var(--ink);
 padding: .15rem .55rem; text-decoration: none; font-size: .75rem; font-weight: 400; letter-spacing: .02em;
 border: 1px solid var(--gold);
 }
-.btn:hover { background: transparent; color: var(--gold); }
+.btn:hover { background: transparent; color: var(--ink); }
 
 .wing {
 position: absolute; left: 50%; top: 50%; width: min(120vw, 1100px);
@@ -118,7 +118,7 @@ html { scroll-behavior: auto; }
 }
 
 /* ---------- Sezioni ---------- */
-.section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.section { padding-block: clamp(3.5rem, 4vw, 6.5rem); }
 h2 {
 margin: 0 0 2rem;
 font-family: var(--serif); font-weight: 300; font-size: clamp(2.4rem, 5.5vw, 3.8rem);
@@ -149,7 +149,7 @@ border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-wei
 }
 .visit a.map:hover { background: var(--gold); color: var(--ink); }
 .hours { width: 100%; border-collapse: collapse; }
-.hours caption { text-align: left; font-family: var(--serif); font-size: 1.7rem; padding-bottom: .75rem; color: var(--cream); }
+.hours caption { text-align: left; font-family: var(--serif); font-size: 1.7rem; padding-bottom: .75rem; color: var(--ink); }
 .hours th, .hours td { padding: .65rem 0; border-bottom: 1px solid rgba(205, 139, 17, 0.4); text-align: left; font-weight: 400; vertical-align: top; }
 .hours td { text-align: right; }
 .hours tr.today th, .hours tr.today td { color: var(--text-on-cream); font-weight: 600; }
@@ -344,6 +344,7 @@ footer p { margin: 0; }
   display: inline-block;
   width: fit-content;
   margin-top: 1rem;
+  margin-bottom: 1rem;
   padding: 0.9rem 1.8rem;
   border: 1px solid var(--ink);
   color: var(--ink);
@@ -353,7 +354,6 @@ footer p { margin: 0; }
   font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
