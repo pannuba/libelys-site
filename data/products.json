@@ -2,11 +2,36 @@
   {
     "title": "Maglioncino test",
     "price": 99.99,
-    "sizes": ["S", "M", "L"],
-    "category": "dresses",
-    "dateAdded": "2026-12-29",
+    "category": "Vestiti",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
     "description": "Maglioncino test molto bello.",
     "image": "data/img/collezione2027/maglioncino.webp",
-    "alt": "Descrizione del maglioncino test"
+    "alt": "Descrizione del maglioncino test",
+    "dateAdded": "2026-12-29"
+  },
+  {
+    "title": "test CMS",
+    "brand": "Rosso25",
+    "price": 120,
+    "category": "Vestiti",
+    "sizes": [
+      "S",
+      "XS",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      "rosso"
+    ],
+    "description": "BELLISSIMO",
+    "image": "data/img/collezione2027/missing.jpg",
+    "alt": "questo test è spettacolare",
+    "dateAdded": "2026-12-30"
   }
 ]

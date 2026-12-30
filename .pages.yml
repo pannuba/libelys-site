@@ -1,0 +1,58 @@
+media:
+  - name: collezione2027
+    label: Immagini Collezione 2027
+    input: data/img/collezione2027
+    output: data/img/collezione2027
+
+content:
+  - name: items
+    label: Items
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+      - name: brand
+        label: Marca
+        type: select
+        options:
+            values: [Rosso25, Altri]
+      - name: price
+        label: Prezzo
+        type: number
+      - name: category
+        label: Categoria
+        type: select
+        options:
+            values: [Vestiti, Scarpe, Fragranze]
+      - name: sizes
+        label: Dimensioni
+        type: select
+        options:
+            multiple: true
+            values: [XS, S, M, L, XL, XXL]
+      - name: colours
+        label: Colori
+        type: string
+        list: true
+      - name: description
+        label: Descrizione
+        type: text
+      - name: image
+        label: Immagine
+        type: image
+        options:
+          media: collezione2027
+      - name: alt
+        label: Descrizione immagine
+        type: string
+      - name: dateAdded
+        label: Data di inserimento
+        type: date
+
+settings:
+  content:
+    merge: true
